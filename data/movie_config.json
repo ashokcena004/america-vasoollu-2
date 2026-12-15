@@ -70,7 +70,8 @@
     "ignore_soldout_chains": ["AMC"],
     "extra": []
   },
-    "kaaka": {
+
+  "kaaka": {
     "movie_url": ["https://www.fandango.com/kaaka-2027-248728/movie-overview"],
     "average_price": 25.0,
     "max_price": 25.0,
@@ -78,6 +79,18 @@
     "poster_url": "https://m.media-amazon.com/images/M/MV5BMTFkNjU1M2MtNGFlOC00Mjc4LWE0MGYtNWJmZjBkMGJlZjdiXkEyXkFqcGc@._V1_.jpg",
     "cover_url": "https://i.cdn.newsbytesapp.com/images/l144_4931795945653.jpg",
     "release_date": "2027-01-13",
+    "ignore_soldout_chains": ["AMC"],
+    "extra": []
+  },
+
+  "king": {
+    "movie_url": ["https://www.fandango.com/king-2026-248678/movie-overview"],
+    "average_price": 20.0,
+    "max_price": 20.0,
+    "default_language": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDI0NDI1ZGUtNDI4MS00OWQxLWE0ZDgtYTViYmIwODdmZTdiXkEyXkFqcGc@._V1_.jpg",
+    "cover_url": "https://cdn.sacnilk.com/image/news300/1000028197.jpg",
+    "release_date": "2026-12-24",
     "ignore_soldout_chains": ["AMC"],
     "extra": []
   }
