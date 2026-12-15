@@ -1,0 +1,8 @@
+openpyxl
+playwright
+python-dotenv
+Pillow
+firebase-admin
+pandas
+pytz
+tqdm
