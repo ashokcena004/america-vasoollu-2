@@ -80,7 +80,7 @@
     "cover_url": "https://i.cdn.newsbytesapp.com/images/l144_4931795945653.jpg",
     "release_date": "2027-01-13",
     "ignore_soldout_chains": ["AMC"],
-    "extra": []
+    "extra": ["EXTRA", "", "", 1500.0, 0, 80]
   },
 
   "king": {
