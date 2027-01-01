@@ -2,12 +2,12 @@
   "queue": [
     {
       "global_slug": "kaaka",
-      "show_date": "2027-01-12",
+      "show_date": "2027-01-13",
       "force_update_advance": false
     },
     {
       "global_slug": "kaaka",
-      "show_date": "2027-01-13",
+      "show_date": "2027-01-12",
       "force_update_advance": false
     }
   ]
